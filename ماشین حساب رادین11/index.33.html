@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>ماشین حساب .رادین نوذز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator"> 
+        <h5> به ماشین حساب بنده خوش آمدید</h5>
+                                                          <hr>
+                                                          <hr>
+                                                          <hr>
+        <br>
+    <h1>ماشین حساب</h1>
+<br>
+                                                           <hr>
+                                                           <hr>
+                                                           <hr>
+<br>
+<br>
+
+    <input id="num1" placeholder=" عدد اول را وارد کنید ">
+    <br>
+    <br>
+    <input id="num2" placeholder=" عدد دوم را وارد کنید">
+    <div class="buttons">
+        <br>
+        <button onclick="add()">+</button>
+        <button onclick="sub()">−</button>
+        <button onclick="mul()">×</button>
+        <button onclick="divi()">÷</button>
+        <button onclick="avg()">%</button>
+        <br>
+       
+    </div>
+    <br>
+     <input id="result" placeholder="نتیجه نهایی" readonly>
+</div>
+<br>
+                                               <hr>                        
+<script>
+function getValues() {
+    return {
+        a: Number(document.getElementById("num1").value),
+        b: Number(document.getElementById("num2").value)
+    };
+}
+
+function add() {
+    var { a, b } = getValues();
+    document.getElementById("result").value = a + b;
+}
+
+function sub() {
+    var { a, b } = getValues();
+    document.getElementById("result").value = a - b;
+}
+
+function mul() {
+    var { a, b } = getValues();
+    document.getElementById("result").value = a * b;
+}
+
+function divi() {
+    var { a, b } = getValues();
+    document.getElementById("result").value = b === 0 ?"خطا, مجتبی قعطش کن" : a / b;
+}
+
+function avg() {
+    var { a, b } = getValues();
+    document.getElementById("result").value = (a + b) / 2;
+}
+</script>
+</body>
+</html>
